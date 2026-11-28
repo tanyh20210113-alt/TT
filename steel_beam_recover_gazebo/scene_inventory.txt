@@ -1,0 +1,110 @@
+System unit: #millimeters; scale: 1.0; units per meter: 1000.0
+NODE: Box001; class: Box; base: Box; hidden: false
+Bounds: #([-1100,-3000,-970], [1100,3000,-950]); transform: (matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0.000198364,-970]); children: 0
+Object: Box001; class: Box; hidden: false; vertices: 8; faces: 12
+First snapshot vertex: [-1100,-3000,-970]
+NODE: Box002; class: Box; base: Box; hidden: false
+Bounds: #([980,-3000,-950], [1000,3000,950]); transform: (matrix3 [1,0,0] [0,1,0] [0,0,1] [990,0.000244141,-950]); children: 0
+Object: Box002; class: Box; hidden: false; vertices: 8; faces: 12
+First snapshot vertex: [980,-3000,-950]
+NODE: Box003; class: Box; base: Box; hidden: false
+Bounds: #([-1000,-3000,-950], [-980,3000,950]); transform: (matrix3 [1,0,0] [0,1,0] [0,0,1] [-990,0.000244141,-950]); children: 0
+Object: Box003; class: Box; hidden: false; vertices: 8; faces: 12
+First snapshot vertex: [-1000,-3000,-950]
+NODE: Box004; class: Box; base: Box; hidden: false
+Bounds: #([-1100,-3000,950], [1100,3000,970]); transform: (matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0.000198364,950]); children: 0
+Object: Box004; class: Box; hidden: false; vertices: 8; faces: 12
+First snapshot vertex: [-1100,-3000,950]
+NODE: Box005; class: Editable_Poly; base: Editable_Poly; hidden: false
+Bounds: #([-980,2780,-950], [980,2800,950]); transform: (matrix3 [1,0,0] [0,1,0] [0,0,1] [0,2790,-950]); children: 0
+Object: Box005; class: Editable_Poly; hidden: false; vertices: 1144; faces: 2292
+First snapshot vertex: [-980,2780,-950]
+NODE: Box006; class: ProBoolean; base: ProBoolean; hidden: false
+Bounds: #([-980,-10,-950], [980,10,950]); transform: (matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,-950]); children: 0
+Object: Box006; class: ProBoolean; hidden: false; vertices: 1144; faces: 2292
+First snapshot vertex: [-980,-10,-950]
+NODE: Box007; class: ProBoolean; base: ProBoolean; hidden: false
+Bounds: #([-980,1385,-950], [980,1405,950]); transform: (matrix3 [1,0,0] [0,1,0] [0,0,1] [0,1395,-950]); children: 0
+Object: Box007; class: ProBoolean; hidden: false; vertices: 1144; faces: 2292
+First snapshot vertex: [-980,1385,-950]
+NODE: Box008; class: ProBoolean; base: ProBoolean; hidden: false
+Bounds: #([-980,-2800,-950], [980,-2780,950]); transform: (matrix3 [1,0,0] [0,1,0] [0,0,1] [0,-2790,-950]); children: 0
+Object: Box008; class: ProBoolean; hidden: false; vertices: 1144; faces: 2292
+First snapshot vertex: [-980,-2800,-950]
+NODE: Box009; class: ProBoolean; base: ProBoolean; hidden: false
+Bounds: #([-980,-1405,-950], [980,-1385,950]); transform: (matrix3 [1,0,0] [0,1,0] [0,0,1] [0,-1395,-950]); children: 0
+Object: Box009; class: ProBoolean; hidden: false; vertices: 1144; faces: 2292
+First snapshot vertex: [-980,-1405,-950]
+NODE: Line001; class: Editable_mesh; base: line; hidden: false
+Bounds: #([625.252,-3000,-950], [875.252,3000,-810.098]); transform: (matrix3 [1,0,0] [0,-1.62921e-07,-1] [0,1,-1.62921e-07] [750.252,-3000,-949.999]); children: 0
+Object: Line001; class: Editable_mesh; hidden: false; vertices: 184; faces: 364
+First snapshot vertex: [700.846,-3000,-819.243]
+NODE: Line002; class: Editable_mesh; base: line; hidden: false
+Bounds: #([125,-3000,-950], [375,3000,-810.098]); transform: (matrix3 [1,0,0] [0,-1.62921e-07,-1] [0,1,-1.62921e-07] [250,-3000,-949.999]); children: 0
+Object: Line002; class: Editable_mesh; hidden: false; vertices: 184; faces: 364
+First snapshot vertex: [200.595,-3000,-819.243]
+NODE: Line003; class: Editable_mesh; base: line; hidden: false
+Bounds: #([-375,-3000,-950], [-125,3000,-810.098]); transform: (matrix3 [1,0,0] [0,-1.62921e-07,-1] [0,1,-1.62921e-07] [-250,-3000,-949.999]); children: 0
+Object: Line003; class: Editable_mesh; hidden: false; vertices: 184; faces: 364
+First snapshot vertex: [-299.405,-3000,-819.243]
+NODE: Line004; class: Editable_mesh; base: line; hidden: false
+Bounds: #([-875,-3000,-950], [-625,3000,-810.098]); transform: (matrix3 [1,0,0] [0,-1.62921e-07,-1] [0,1,-1.62921e-07] [-750,-3000,-949.999]); children: 0
+Object: Line004; class: Editable_mesh; hidden: false; vertices: 184; faces: 364
+First snapshot vertex: [-799.406,-3000,-819.243]
+NODE: Line005; class: Editable_mesh; base: line; hidden: false
+Bounds: #([625.252,-3000,810.099], [875.252,3000,950]); transform: (matrix3 [1,0,0] [0,-1.62921e-07,-1] [0,1,-1.62921e-07] [750.252,-3000,810.1]); children: 0
+Object: Line005; class: Editable_mesh; hidden: false; vertices: 184; faces: 364
+First snapshot vertex: [700.846,-3000,819.244]
+NODE: Line006; class: Editable_mesh; base: line; hidden: false
+Bounds: #([125,-3000,810.099], [375,3000,950]); transform: (matrix3 [1,0,0] [0,-1.62921e-07,-1] [0,1,-1.62921e-07] [250,-3000,810.1]); children: 0
+Object: Line006; class: Editable_mesh; hidden: false; vertices: 184; faces: 364
+First snapshot vertex: [200.595,-3000,819.244]
+NODE: Line007; class: Editable_mesh; base: line; hidden: false
+Bounds: #([-375,-3000,810.099], [-125,3000,950]); transform: (matrix3 [1,0,0] [0,-1.62921e-07,-1] [0,1,-1.62921e-07] [-250,-3000,810.1]); children: 0
+Object: Line007; class: Editable_mesh; hidden: false; vertices: 184; faces: 364
+First snapshot vertex: [-299.405,-3000,819.244]
+NODE: Line008; class: Editable_mesh; base: line; hidden: false
+Bounds: #([-875,-3000,810.099], [-625,3000,950]); transform: (matrix3 [1,0,0] [0,-1.62921e-07,-1] [0,1,-1.62921e-07] [-750,-3000,810.1]); children: 0
+Object: Line008; class: Editable_mesh; hidden: false; vertices: 184; faces: 364
+First snapshot vertex: [-799.406,-3000,819.244]
+NODE: 001; class: ProBoolean; base: ProBoolean; hidden: false
+Bounds: #([250,2715,-350], [750,2865,350]); transform: (matrix3 [1,0,0] [0,-1.62921e-07,-1] [0,1,-1.62921e-07] [0,1765,-9.9999]); children: 0
+Object: 001; class: ProBoolean; hidden: false; vertices: 918; faces: 1832
+First snapshot vertex: [744.873,2715,-239.019]
+NODE: 002; class: ProBoolean; base: ProBoolean; hidden: false
+Bounds: #([-750,2715,-350], [-250,2865,350]); transform: (matrix3 [1,0,0] [0,-1.62921e-07,-1] [0,1,-1.62921e-07] [-1000,1765,-9.9999]); children: 0
+Object: 002; class: ProBoolean; hidden: false; vertices: 918; faces: 1832
+First snapshot vertex: [-255.128,2715,-239.019]
+NODE: 003; class: ProBoolean; base: ProBoolean; hidden: false
+Bounds: #([250,1320,-350], [750,1470,350]); transform: (matrix3 [1,0,0] [0,-1.62921e-07,-1] [0,1,-1.62921e-07] [0,370,-9.9999]); children: 0
+Object: 003; class: ProBoolean; hidden: false; vertices: 918; faces: 1832
+First snapshot vertex: [744.873,1320,-239.019]
+NODE: 004; class: ProBoolean; base: ProBoolean; hidden: false
+Bounds: #([-750,1320,-350], [-250,1470,350]); transform: (matrix3 [1,0,0] [0,-1.62921e-07,-1] [0,1,-1.62921e-07] [-1000,370,-9.9999]); children: 0
+Object: 004; class: ProBoolean; hidden: false; vertices: 918; faces: 1832
+First snapshot vertex: [-255.128,1320,-239.019]
+NODE: 005; class: ProBoolean; base: ProBoolean; hidden: false
+Bounds: #([250,-75.0002,-350], [750,75.0001,350]); transform: (matrix3 [1,0,0] [0,-1.62921e-07,-1] [0,1,-1.62921e-07] [0,-1025,-9.9999]); children: 0
+Object: 005; class: ProBoolean; hidden: false; vertices: 918; faces: 1832
+First snapshot vertex: [744.873,-75.0001,-239.019]
+NODE: 006; class: ProBoolean; base: ProBoolean; hidden: false
+Bounds: #([-750,-75.0002,-350], [-250,75.0001,350]); transform: (matrix3 [1,0,0] [0,-1.62921e-07,-1] [0,1,-1.62921e-07] [-1000,-1025,-9.9999]); children: 0
+Object: 006; class: ProBoolean; hidden: false; vertices: 918; faces: 1832
+First snapshot vertex: [-255.128,-75.0001,-239.019]
+NODE: 007; class: ProBoolean; base: ProBoolean; hidden: false
+Bounds: #([250,-1470,-350], [750,-1320,350]); transform: (matrix3 [1,0,0] [0,-1.62921e-07,-1] [0,1,-1.62921e-07] [0,-2420,-9.9999]); children: 0
+Object: 007; class: ProBoolean; hidden: false; vertices: 918; faces: 1832
+First snapshot vertex: [744.873,-1470,-239.019]
+NODE: 008; class: ProBoolean; base: ProBoolean; hidden: false
+Bounds: #([-750,-1470,-350], [-250,-1320,350]); transform: (matrix3 [1,0,0] [0,-1.62921e-07,-1] [0,1,-1.62921e-07] [-1000,-2420,-9.9999]); children: 0
+Object: 008; class: ProBoolean; hidden: false; vertices: 918; faces: 1832
+First snapshot vertex: [-255.128,-1470,-239.019]
+NODE: 009; class: ProBoolean; base: ProBoolean; hidden: false
+Bounds: #([250,-2865,-350], [750,-2715,350]); transform: (matrix3 [1,0,0] [0,-1.62921e-07,-1] [0,1,-1.62921e-07] [0,-3815,-9.9999]); children: 0
+Object: 009; class: ProBoolean; hidden: false; vertices: 918; faces: 1832
+First snapshot vertex: [744.873,-2865,-239.019]
+NODE: 010; class: ProBoolean; base: ProBoolean; hidden: false
+Bounds: #([-750,-2865,-350], [-250,-2715,350]); transform: (matrix3 [1,0,0] [0,-1.62921e-07,-1] [0,1,-1.62921e-07] [-1000,-3815,-9.9999]); children: 0
+Object: 010; class: ProBoolean; hidden: false; vertices: 918; faces: 1832
+First snapshot vertex: [-255.128,-2865,-239.019]
+EXPORT COMPLETE

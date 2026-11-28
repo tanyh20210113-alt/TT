@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<sdf version="1.6">
+  <model name="steel_beam_recover_gazebo">
+    <static>true</static>
+    <link name="steel_structure">
+      <visual name="steel_visual">
+        <geometry><mesh><uri>model://steel_beam_recover_gazebo/meshes/steel_beam.stl</uri><scale>1 1 1</scale></mesh></geometry>
+        <material><ambient>0.45 0.48 0.52 1</ambient><diffuse>0.60 0.63 0.67 1</diffuse><specular>0.25 0.25 0.25 1</specular></material>
+      </visual>
+      <collision name="steel_collision">
+        <geometry><mesh><uri>model://steel_beam_recover_gazebo/meshes/steel_beam.stl</uri><scale>1 1 1</scale></mesh></geometry>
+      </collision>
+    </link>
+  </model>
+</sdf>
