@@ -1,7 +1,7 @@
 {
-  "vertices": 16404,
-  "source_triangles": 32740,
-  "exported_triangles": 32740,
+  "vertices": 19024,
+  "source_triangles": 38020,
+  "exported_triangles": 38020,
   "discarded_degenerate": 0,
   "dimensions_m": [
     2.2,
